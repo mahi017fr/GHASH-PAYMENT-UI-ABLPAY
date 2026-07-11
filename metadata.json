@@ -1,0 +1,6 @@
+{
+  "name": "bKash",
+  "description": "A premium, high-fidelity financial platform inspired by bKash, styled with an elegant pink digital wallet theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
